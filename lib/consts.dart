@@ -1,7 +1,0 @@
-
-const GEMINI_API_KEY ="AIzaSyDRwcxLODcQGAh__Pi5i4rXwRvpPn5ZC5U";
-
-
-
-
-const NEWS_API_KEY ="105e2c6c23594403a2150671fab49708";
